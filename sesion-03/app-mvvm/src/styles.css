@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #172b3a; background: #f5f8fa; }
+main { max-width: 860px; margin: 0 auto; padding: 1rem; }
+a { color: #004e80; }
+.menu { position: sticky; top: 0; display: flex; gap: .5rem; padding: .75rem 1rem; background: #004e80; }
+.menu a, .menu button { color: #fff; background: none; border: 0; border-radius: 4px; padding: .5rem 1rem; font: inherit; text-decoration: none; cursor: pointer; }
+.menu .active { background: #fff; color: #004e80; font-weight: 700; }
+.submenu { display: flex; gap: 1.5rem; border-bottom: 1px solid #ccd8e0; }
+.submenu a { padding: .5rem 0; text-decoration: none; }
+.submenu .active { border-bottom: 3px solid #004e80; font-weight: 700; }
+.buscador { display: flex; gap: .5rem; margin-bottom: 1rem; }
+input, button { font: inherit; padding: .5rem .75rem; }
+.columnas { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; }
+table { flex: 2 1 300px; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: .6rem; border-bottom: 1px solid #dde5ea; }
+tbody tr { cursor: pointer; }
+tbody tr:hover, tr.seleccionado { background: #d8ebf7; }
+.enlace { border: 0; background: none; padding: 0; cursor: pointer; }
+.cuadro { flex: 1 1 240px; background: #fff; border: 2px solid #004e80; border-radius: 6px; padding: 0 1rem 1rem; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: .4rem 1rem; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+dialog { border: 0; border-radius: 8px; padding: 1.5rem; max-width: 90vw; }
+dialog::backdrop { background: rgb(0 0 0 / .5); }
