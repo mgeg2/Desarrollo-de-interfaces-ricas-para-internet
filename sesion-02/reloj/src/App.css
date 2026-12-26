@@ -1,0 +1,73 @@
+.clockCard {
+  width: min(420px, calc(100vw - 32px));
+  margin: 10vh auto 0;
+  padding: 32px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 18px 50px rgba(27, 39, 57, 0.15);
+  text-align: center;
+}
+
+.clockLabel {
+  margin: 0 0 8px;
+  color: #78869a;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.clock {
+  display: block;
+  color: #263448;
+  font-size: clamp(42px, 12vw, 64px);
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.saveButton {
+  margin-top: 24px;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 8px;
+  background: #5d72c4;
+  color: #fff;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.saveButton:hover {
+  background: #4d61ad;
+}
+
+.savedSection {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #edf0f4;
+  text-align: left;
+}
+
+.savedSection h2 {
+  margin: 0 0 12px;
+  color: #263448;
+  font-size: 18px;
+}
+
+.emptyState {
+  margin: 0;
+  color: #94a0b2;
+}
+
+.savedList {
+  max-height: 220px;
+  overflow-y: auto;
+  margin: 0;
+  padding-left: 24px;
+  color: #4c5a70;
+}
+
+.savedList li {
+  padding: 5px 0;
+  font-variant-numeric: tabular-nums;
+}
